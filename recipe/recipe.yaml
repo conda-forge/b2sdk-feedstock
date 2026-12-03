@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: b2sdk
-  version: "2.13.5"
+  version: "2.13.6"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/b2sdk-${{ version }}.tar.gz
-  sha256: 584a5746be087476fd6106cc7635c2da032d484b73634f7e6afc5758f25c2b5b
+  sha256: e355f8b32a8c64ceda42fb251b94ee3a1f0d3c4d2732df54782fadbe408e4e04
 
 build:
   number: 0
